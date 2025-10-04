@@ -1,0 +1,6 @@
+Actividad_Modular_8_Javier_Medina.ipynb
+__pycache__/
+.bert_clinical/
+.logs/
+.out_pt/
+*.py
